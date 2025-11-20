@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>simulador de alcancia</h1>
+    </header>
+    <main>
+
+
+        <section class="container">
+            <div class="card">
+                <h3>depositar</h3>
+
+                <select id="Depositar">
+                    <option value="">Selecciona una cantidad</option>
+                    <option value="1">$1</option>
+                    <option value="2">$2</option>
+                    <option value="5">$5</option>
+                    <option value="10">$10</option>
+                    <option value="20">$20</option>
+                    <option value="50">$50</option>
+                    <option value="100">$100</option>
+                    <option value="200">$200</option>
+                    <option value="500">$500</option>
+                </select>
+
+                <button id="btnGuardar">Guardar</button>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card">
+                <h3>Retirar</h3>
+                <input type="number" id="Retirar" placeholder="Cantidad a retirar">
+                <button id="btnRetirar">Retirar</button>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Saldo actual: $<span id="saldo">0</span></h2>
+            <button id="btnreiniciar">Reiniciar</button>
+        </section>
+        <section class="container">
+            <h3>Movimientos</h3>
+            <ul id="historial"></ul>
+        </section>
+    </main>
+
+    <script src="calculo.js"></script>
+</body>
+
+</html>
